@@ -1,5 +1,3 @@
-# Přehled
-
 Pexeso je karetní hra založená na paměti, kde cílem je najít páry shodných karet tak, že je otočíte po dvou. Tato implementace Java umožňuje režimy pro jednoho hráče i pro dva hráče s podporou sítě 4x4 karet.
 
 ## Herní vlastnosti:
